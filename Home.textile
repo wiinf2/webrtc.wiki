@@ -1,7 +1,7 @@
 Download code and run:
 
 Pre-requirements:
-- composer (see getcomposer.org
+- composer (see getcomposer.org)
 - database "webrtc" and database "webrtc_test", both utf-8
 
 > go into root folder of project
