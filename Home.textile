@@ -1,1 +1,30 @@
-ToDo: Anleitung zum installieren.
+Download code and run:
+
+Pre-requirements:
+- composer (see getcomposer.org
+- database "webrtc" and database "webrtc_test", both utf-8
+
+> go into root folder of project
+
+1) composer install
+-> fill in values of parameters.yml file during composer installation, e.g.
+
+<pre><code>database_host: 127.0.0.1
+    database_port: null
+    database_name: webrtc
+    database_user: root
+    database_test_name: webrtc_test
+    database_password: null
+    mailer_transport: smtp
+    mailer_host: 127.0.0.1
+    mailer_user: null
+    mailer_password: null
+    secret: someSecretKey
+    jwt_key_pass_phrase: JWTPassPhrase (ask novacp for key)</code></pre>
+
+2) - php bin/console doctrine:schema:update
+   - php bin/console doctrine:schema:update --env=test
+
+2) php bin/console assets:install
+
+3) try to run tests to see if everything passes: bin\phpunit (win), for linux, add ./bin
