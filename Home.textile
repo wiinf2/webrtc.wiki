@@ -22,8 +22,9 @@ Pre-requirements:
     secret: someSecretKey
     jwt_key_pass_phrase: JWTPassPhrase (ask novacp for key)</code></pre>
 
-2) - php bin/console doctrine:schema:update
-   - php bin/console doctrine:schema:update --env=test
+2) 
+- php bin/console doctrine:schema:update
+- php bin/console doctrine:schema:update --env=test
 
 2) php bin/console assets:install
 
