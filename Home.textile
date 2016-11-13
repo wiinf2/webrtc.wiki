@@ -26,6 +26,6 @@ Download code and run:
 - php bin/console doctrine:schema:update
 - php bin/console doctrine:schema:update --env=test
 
-2) php bin/console assets:install
+3) php bin/console assets:install
 
-3) try to run tests to see if everything passes: bin\phpunit (win), for linux, add ./bin
+4) try to run tests to see if everything passes: bin\phpunit (win), for linux, add ./bin
