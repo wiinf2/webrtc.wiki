@@ -1,6 +1,6 @@
 Pre-requirements:
 - composer (see getcomposer.org)
-- database "webrtc" and database "webrtc_test", both utf-8
+- database "webrtc" and "webrtc_test", both utf-8
 
 Download code and run:
 
